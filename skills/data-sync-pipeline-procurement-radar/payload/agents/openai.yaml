@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数据同步链路招投标商机雷达"
+display_name_en: "Data Synchronization Pipeline Opportunity Radar"
+short_description: "发现数据同步链路招采线索并按公告核验同步范围与服务阶段"
+description: "查询数据同步链路招采公告，区分同步软件、平台建设、接口开发、迁移割接、适配实施、升级扩容和运维服务；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $data-sync-pipeline-procurement-radar 查找数据同步链路招采线索，按公告核验源端、目标端、同步任务和采购阶段。"
+examples_zh:
+  - "查全国近30天数据同步链路采购公告，先看第1页。"
+  - "查广东实时数据同步、数据库复制和数据交换平台项目，区分软件采购、开发实施与运维服务。"
+  - "分析近6个月数据同步链路采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide data synchronization pipeline procurement notices from the past 30 days, starting with page one."
+  - "Find real-time data synchronization, database replication and data exchange platform projects in Guangdong, separating software, implementation and support."
+  - "Analyze the regional distribution of data synchronization pipeline procurement notices over six months, stating sample limits."
+interface:
+  display_name: "数据同步链路招投标商机雷达"
+  short_description: "发现数据同步链路招采线索并按公告核验同步范围与服务阶段"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-sync-pipeline-procurement-radar 查找数据同步链路招采线索。"
